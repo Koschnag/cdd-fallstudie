@@ -29,6 +29,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: Koschnag/runenruf
+          ref: v0.1.0
           path: .runenruf
 
       - name: Gate — Modell konvergiert?

@@ -35,7 +35,7 @@ let ``Bedrohungen nennen die kritischen Threats`` () =
 let ``Jede Bedrohung traegt eine Gegenmassnahme`` () =
     // Tabelle hat zwei Spalten je Zeile (Bedrohung & Gegenmaßnahme); kein leeres Gegenmaßnahmen-Feld.
     let t = gen "bedrohungen.tex"
-    Assert.DoesNotContain("& \\\\", t)
+    Assert.DoesNotMatch(@"&\s*\\\\", t)  // leere Gegenmaßnahme = Spalte nur Whitespace
 
 [<Fact; Trait("spot", "spec-ist-zustand-live-test-1")>]
 let ``Ist-Zustand liefert generierte Makros`` () =
@@ -47,6 +47,8 @@ let ``Ist-Zustand liefert generierte Makros`` () =
 let ``Ist-Zustand-Zahlen sind plausibel (nicht null)`` () =
     let t = gen "ist-zustand.tex"
     Assert.Matches(@"istCddKnoten\}\{[1-9][0-9]*\}", t)
+    Assert.Matches(@"istRunenrufKnoten\}\{[1-9][0-9]*\}", t)
+    Assert.Matches(@"istRunenrufSpecs\}\{[1-9][0-9]*\}", t)
 
 [<Fact; Trait("spot", "spec-ableitung-outputs-test-1")>]
 let ``Thesis und Paper teilen dieselben Kapitel-Quellen`` () =

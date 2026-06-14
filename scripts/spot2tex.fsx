@@ -16,13 +16,18 @@ let alle =
 
 let case (e: JsonElement) = e.GetProperty("Payload").GetProperty("Case").GetString()
 let item (e: JsonElement) = e.GetProperty("Payload").GetProperty("Fields").GetProperty("Item")
-let str (e: JsonElement) (n: string) = e.GetProperty(n).GetString()
+let str (e: JsonElement) (n: string) =
+    match e.TryGetProperty n with
+    | true, v -> v.GetString()
+    | _ -> ""
 
 // LaTeX-Sonderzeichen maskieren
 let esc (s: string) =
-    s.Replace("\\", "\\textbackslash{}").Replace("&", "\\&").Replace("%", "\\%")
-     .Replace("$", "\\$").Replace("#", "\\#").Replace("_", "\\_")
+    s.Replace("\\", "\u0001")  // Backslash zuerst parken, am Ende einsetzen (sonst werden seine {} mit-escaped)
+     .Replace("&", "\\&").Replace("%", "\\%").Replace("$", "\\$")
+     .Replace("#", "\\#").Replace("_", "\\_")
      .Replace("{", "\\{").Replace("}", "\\}").Replace("~", "\\textasciitilde{}")
+     .Replace("\u0001", "\\textbackslash{}")
 
 let knoten c = alle |> Array.filter (fun (_, e) -> case e = c) |> Array.map snd |> Array.sortBy (fun e -> str (item e) (if c="KnowledgeNode" then "Title" elif c="RiskNode" then "Statement" else "Name"))
 

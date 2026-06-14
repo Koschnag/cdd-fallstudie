@@ -16,7 +16,9 @@ let spotDir p = Path.Combine(p, ".spot")
 
 let private dateien p =
     let d = spotDir p
-    if Directory.Exists d then Directory.GetFiles(d, "*.json") else [||]
+    if not (Directory.Exists d) then
+        failwithf "Säule fehlt: %s (kein .spot-Verzeichnis) — Ist-Zustand wäre unvollständig" d
+    Directory.GetFiles(d, "*.json")
 
 let private kindOf (f: string) =
     use doc = JsonDocument.Parse(File.ReadAllText f)
@@ -24,7 +26,9 @@ let private kindOf (f: string) =
 
 let private conv (f: string) =
     use doc = JsonDocument.Parse(File.ReadAllText f)
-    doc.RootElement.GetProperty("Convergence").GetString()
+    match doc.RootElement.TryGetProperty "Convergence" with
+    | true, v -> v.GetString()
+    | _ -> "Pending"
 
 let private istId (f: string) = Path.GetFileNameWithoutExtension f
 
