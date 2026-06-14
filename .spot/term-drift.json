@@ -1,0 +1,24 @@
+{
+  "Id": "term-drift",
+  "Payload": {
+    "Case": "TermNode",
+    "Fields": {
+      "Item": {
+        "Name": "Drift",
+        "Definition": "Auseinanderlaufen von Modell und Code über die Zeit — die historische Todesursache der MDA",
+        "Synonyms": [
+          "MDA-Friedhof"
+        ],
+        "Relations": [
+          {
+            "Case": "RelatesTo",
+            "Fields": {
+              "Item": "term-konvergenz"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

@@ -1,0 +1,13 @@
+{
+  "Id": "premise-orakel-vorbedingung",
+  "Payload": {
+    "Case": "PremiseNode",
+    "Fields": {
+      "Item": {
+        "Statement": "Die Kostenthese hält nur, solange das Orakel fälschungssicher ist: Tests aus der Spec abgeleitet, Konvergenz gemessen, Status nie von Hand gesetzt",
+        "Rationale": "Ein gamebares Gate lässt billige Modelle zuverlässig grünen Müll produzieren — je billiger der Generator, desto härter muss das Gate sein"
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

@@ -1,0 +1,25 @@
+\chapter{Fallprojekte}
+\label{kap:faelle}
+
+\section{Werkzeug: CDD selbst}
+CDD pflegt ein CI-validiertes Selbstmodell von derzeit \istCddKnoten{} Knoten
+(\texttt{\istCddAligned} davon Aligned). Es ist damit zugleich Werkzeug und erstes
+Fallobjekt --- die Methode wird an sich selbst angewandt (Dogfooding,
+Spec \texttt{spec-beleg-dogfooding}).
+
+\section{Abgeleitetes Projekt: Runenruf}
+Aus CDD heraus entstand \emph{Runenruf}, ein Echtzeit-Strategie-Rollenspiel als Hommage an
+SpellForce~1. Sein SPOT umfasst \istRunenrufKnoten{} Knoten mit \istRunenrufSpecs{} Specs
+und \istRunenrufTests{} abgeleiteten Tests (\istRunenrufAligned{} Knoten Aligned). Der
+Vertical Slice umfasst eine deterministische Simulation (sechs Völker, Avatar-RPG), einen
+OpenGL-Renderer und ein eigenes Werkzeug zur prozeduralen Asset-Generierung. Eine
+Release-Pipeline liefert fertig compilierte Binaries für vier Plattformen --- aber nur
+durch ein vorgeschaltetes CDD-Gate hindurch: Ist das Modell inkonsistent, entsteht kein
+Release. Plan und Auslieferung sind damit synchron.
+
+\section{Selbstkorrektur des Werkzeugs}
+Die Konvergenz-Messung von Runenruf deckte eine Lücke in CDD auf: Das Werkzeug zur
+Komponenten-Synchronisierung berücksichtigte zunächst nur das Verzeichnis \texttt{src/};
+Runenrufs Asset-Werkzeug lag unter \texttt{tools/} und blieb unerkannt. Der Fund führte zu
+einer Korrektur am Werkzeug selbst. Dies illustriert die \emph{Ko-Evolution}: Das
+abgeleitete Projekt verbessert das Werkzeug, weil es es als echter Konsument benutzt.

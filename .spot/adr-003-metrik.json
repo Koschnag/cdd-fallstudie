@@ -1,0 +1,16 @@
+{
+  "Id": "adr-003-metrik",
+  "Payload": {
+    "Case": "DecisionNode",
+    "Fields": {
+      "Item": {
+        "Title": "Metrik = Versuche + Tokens bis Konvergenz",
+        "Context": "'Kosten' braucht eine operationale Definition",
+        "Choice": "Pro Spec: Anzahl Loop-Durchläufe und Output-Tokens, bis das Gate grün ist (oder Abbruch-Limit); plus Defekte pro Spec nach Konvergenz",
+        "Consequences": "Direkt aus dem automatisierten Gate ablesbar; reproduzierbar",
+        "Supersedes": null
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

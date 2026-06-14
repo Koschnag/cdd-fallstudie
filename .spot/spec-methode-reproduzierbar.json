@@ -1,0 +1,25 @@
+{
+  "Id": "spec-methode-reproduzierbar",
+  "Payload": {
+    "Case": "SpecNode",
+    "Fields": {
+      "Item": {
+        "Title": "Methode reproduzierbar beschrieben",
+        "Intent": "Ein Leser kann CDD-Vorgehen nachvollziehen und anwenden",
+        "Criteria": [
+          {
+            "Given": "das Methodenkapitel",
+            "When": "es gelesen wird",
+            "Then": "beschreibt den Zyklus Spec→derive-tests→Code→validate/sync→PR vollständig"
+          },
+          {
+            "Given": "die Konvergenz-Definition",
+            "When": "sie nachgeschlagen wird",
+            "Then": "ist Aligned/Diverged/Orphaned/Pending operational definiert"
+          }
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

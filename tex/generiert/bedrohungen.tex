@@ -1,0 +1,12 @@
+% generiert von spot2tex.fsx
+\begin{longtable}{p{0.48\textwidth}p{0.46\textwidth}}
+\toprule
+\textbf{Bedrohung (W'keit/Impact)} & \textbf{Gegenmaßnahme} \\ \midrule
+\endhead
+\textbf{Externe Validität: bisher n=2 Projekte, ein Autor (Frontier-Modell), kein gemessener Billig-Modell-Lauf} (High/High) & Ehrlich als offen ausweisen; Phase-2-Mistral-Lauf und die Baseline-Kontrolle als geplante Validierung dokumentieren; Kostenthese als Hypothese, nicht als Ergebnis kennzeichnen \\ \addlinespace
+\textbf{Garbage-Spec → grüner Müll: niemand prüft automatisch, ob die Spec selbst richtig ist} (High/Critical) & Spec-Autorenschaft als irreduzible Mensch-/Frontier-Arbeit deklarieren; Tests aus Spec abgeleitet, nicht modell-geschrieben; Review der Specs als expliziter Schritt \\ \addlinespace
+\textbf{Grüne Teile ≠ grünes Ganzes: das Gate misst pro Knoten, Integrations-/emergente Fehler sind der blinde Fleck} (Medium/High) & Integrations-Specs mit übergreifenden Akzeptanzkriterien einführen; Determinismus-Hash über den Gesamtzustand als Komposlitions-Orakel \\ \addlinespace
+\textbf{SPOT-Pflege wird teurer als der Code, den er erzeugt — die zentrale ökonomische Bedrohung} (Medium/Critical) & Alles Ableitbare wird abgeleitet (Tests, Diagramme, Doku); Pflegekosten in der Ökonomie-Rechnung gegen die Ersparnis netten und ausweisen \\ \addlinespace
+\textbf{Wiederholung des MDA-Scheiterns (Drift)} (Low/High) & Konvergenz wird gemessen und CI-gegated statt manuell gepflegt — genau die automatisierte Drift-Kontrolle, die MDA fehlte \\ \addlinespace
+\bottomrule
+\end{longtable}

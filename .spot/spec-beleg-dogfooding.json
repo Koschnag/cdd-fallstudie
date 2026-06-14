@@ -1,0 +1,25 @@
+{
+  "Id": "spec-beleg-dogfooding",
+  "Payload": {
+    "Case": "SpecNode",
+    "Fields": {
+      "Item": {
+        "Title": "Dogfooding belegt",
+        "Intent": "CDD verbessert sich am eigenen und am abgeleiteten Projekt",
+        "Criteria": [
+          {
+            "Given": "der Beleg-Abschnitt",
+            "When": "er geprüft wird",
+            "Then": "zitiert konkrete Funde (z. B. sync scannt tools/ nach Runenruf-Bedarf) mit Repo-Referenz"
+          },
+          {
+            "Given": "das CDD-Selbstmodell",
+            "When": "es betrachtet wird",
+            "Then": "ist als CI-validiertes .spot/ nachgewiesen"
+          }
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

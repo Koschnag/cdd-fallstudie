@@ -1,0 +1,14 @@
+{
+  "Id": "spec-methode-reproduzierbar-test-1",
+  "Payload": {
+    "Case": "TestNode",
+    "Fields": {
+      "Item": {
+        "SpecRef": "spec-methode-reproduzierbar",
+        "Name": "Methode reproduzierbar beschrieben \u2014 when es gelesen wird then beschreibt den Zyklus Spec\u2192derive-tests\u2192Code\u2192validate/sync\u2192PR vollst\u00E4ndig",
+        "Derived": true
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

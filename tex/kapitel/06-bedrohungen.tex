@@ -1,0 +1,17 @@
+\chapter{Bedrohungen der Gültigkeit}
+\label{kap:bedrohungen}
+
+Die folgende Übersicht ist aus den \texttt{Risk}-Knoten des SPOT generiert
+(Spec \texttt{spec-bedrohungen}); jede kritische Bedrohung trägt eine Gegenmaßnahme.
+
+\input{generiert/bedrohungen}
+
+\section{Die zwei härtesten Löcher}
+Zwei Bedrohungen verdienen besondere Aufmerksamkeit. Erstens das \emph{Orakel-Problem}:
+Das Gate prüft Code gegen Tests, Tests stammen aus der Spec --- aber niemand prüft
+automatisch, ob die Spec selbst richtig ist. Eine falsche Spec erzeugt zuverlässig grünen
+Müll. Die Antwort ist, Spec-Autorenschaft als irreduzible menschliche bzw.
+Frontier-Arbeit zu deklarieren. Zweitens die \emph{Pflegekosten}: Wird der SPOT teurer als
+der Code, den er erzeugt, kollabiert die ökonomische Begründung. Die Gegenmaßnahme --- alles
+Ableitbare wird abgeleitet --- muss in der Endabrechnung gegen die Ersparnis genettet
+werden. Beide Bedrohungen sind im Modell selbst als kritische Risiken verankert.

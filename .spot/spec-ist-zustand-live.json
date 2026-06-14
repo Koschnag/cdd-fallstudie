@@ -1,0 +1,25 @@
+{
+  "Id": "spec-ist-zustand-live",
+  "Payload": {
+    "Case": "SpecNode",
+    "Fields": {
+      "Item": {
+        "Title": "Ist-Zustand live eingebettet",
+        "Intent": "Die Arbeit zeigt echte, generierte Zahlen, keine behaupteten",
+        "Criteria": [
+          {
+            "Given": "die Kennzahlen beider Projekte",
+            "When": "das Dokument gebaut wird",
+            "Then": "stammen aus einem Generator über die echten .spot/-Stände, nicht aus Handeingabe"
+          },
+          {
+            "Given": "ein Stand ändert sich",
+            "When": "neu generiert wird",
+            "Then": "ändert sich die Zahl im PDF entsprechend"
+          }
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

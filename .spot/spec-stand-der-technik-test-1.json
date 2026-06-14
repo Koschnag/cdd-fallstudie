@@ -1,0 +1,14 @@
+{
+  "Id": "spec-stand-der-technik-test-1",
+  "Payload": {
+    "Case": "TestNode",
+    "Fields": {
+      "Item": {
+        "SpecRef": "spec-stand-der-technik",
+        "Name": "Stand der Technik vollst\u00E4ndig und abgegrenzt \u2014 when das Kapitel generiert wird then nennt es MDA, BDD, CEGIS, formale Methoden und die lebenden Verwandten (Tessl/Kiro/Spec Kit)",
+        "Derived": true
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

@@ -1,0 +1,15 @@
+{
+  "Id": "risk-mda-wiederholung",
+  "Payload": {
+    "Case": "RiskNode",
+    "Fields": {
+      "Item": {
+        "Statement": "Wiederholung des MDA-Scheiterns (Drift)",
+        "Likelihood": "Low",
+        "Impact": "High",
+        "Mitigation": "Konvergenz wird gemessen und CI-gegated statt manuell gepflegt — genau die automatisierte Drift-Kontrolle, die MDA fehlte"
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

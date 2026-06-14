@@ -1,0 +1,19 @@
+{
+  "Id": "know-bdd",
+  "Payload": {
+    "Case": "KnowledgeNode",
+    "Fields": {
+      "Item": {
+        "Title": "Behaviour-Driven Development / Gherkin",
+        "Source": "https://cucumber.io/docs/gherkin/",
+        "MediaType": "link",
+        "Takeaways": [
+          "Given/When/Then ist wörtlich CDDs Spec-Form",
+          "Ausführbare Akzeptanzkriterien seit ~2010 Standard",
+          "Es fehlt: Modellgraph, LLM, Konvergenz über das ganze Modell"
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

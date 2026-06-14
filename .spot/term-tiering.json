@@ -1,0 +1,15 @@
+{
+  "Id": "term-tiering",
+  "Payload": {
+    "Case": "TermNode",
+    "Fields": {
+      "Item": {
+        "Name": "Modell-Tiering",
+        "Definition": "Zuordnung von Aufgaben zu Modellklassen nach Urteilsbedarf: Frontier für Spec-Autorenschaft, Mid für Implementierung, Tiny für Mechanik",
+        "Synonyms": [],
+        "Relations": []
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

@@ -1,0 +1,15 @@
+{
+  "Id": "risk-komposition",
+  "Payload": {
+    "Case": "RiskNode",
+    "Fields": {
+      "Item": {
+        "Statement": "Grüne Teile ≠ grünes Ganzes: das Gate misst pro Knoten, Integrations-/emergente Fehler sind der blinde Fleck",
+        "Likelihood": "Medium",
+        "Impact": "High",
+        "Mitigation": "Integrations-Specs mit übergreifenden Akzeptanzkriterien einführen; Determinismus-Hash über den Gesamtzustand als Komposlitions-Orakel"
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

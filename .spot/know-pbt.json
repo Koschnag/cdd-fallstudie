@@ -1,0 +1,19 @@
+{
+  "Id": "know-pbt",
+  "Payload": {
+    "Case": "KnowledgeNode",
+    "Fields": {
+      "Item": {
+        "Title": "Property-based Testing (QuickCheck, Hypothesis)",
+        "Source": "https://hypothesis.works/",
+        "MediaType": "link",
+        "Takeaways": [
+          "Eingaben generieren, Invarianten prüfen",
+          "Invariante statt Beispiel als Orakel",
+          "Echo in CDDs Invarianten-Knoten"
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

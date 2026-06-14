@@ -1,0 +1,14 @@
+{
+  "Id": "tool-cdd",
+  "Payload": {
+    "Case": "ToolNode",
+    "Fields": {
+      "Item": {
+        "Name": "CDD CLI/Cockpit/MCP",
+        "Purpose": "Der spec-driven Werkzeugkasten selbst — validate, sync-code, sync-tests, derive-tests, export-context",
+        "Endpoint": "https://github.com/Koschnag/cong-driven-development"
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

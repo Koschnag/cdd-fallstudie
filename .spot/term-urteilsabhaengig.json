@@ -1,0 +1,22 @@
+{
+  "Id": "term-urteilsabhaengig",
+  "Payload": {
+    "Case": "TermNode",
+    "Fields": {
+      "Item": {
+        "Name": "urteilsabhängig",
+        "Definition": "Anforderung ohne billiges Orakel (perzeptuell, subjektiv, hardware-abhängig) — braucht Mensch oder Frontier-Modell",
+        "Synonyms": [],
+        "Relations": [
+          {
+            "Case": "IsA",
+            "Fields": {
+              "Item": "term-anforderungsklasse"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

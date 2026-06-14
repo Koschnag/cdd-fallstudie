@@ -1,0 +1,15 @@
+{
+  "Id": "risk-generalisierbarkeit",
+  "Payload": {
+    "Case": "RiskNode",
+    "Fields": {
+      "Item": {
+        "Statement": "Externe Validität: bisher n=2 Projekte, ein Autor (Frontier-Modell), kein gemessener Billig-Modell-Lauf",
+        "Likelihood": "High",
+        "Impact": "High",
+        "Mitigation": "Ehrlich als offen ausweisen; Phase-2-Mistral-Lauf und die Baseline-Kontrolle als geplante Validierung dokumentieren; Kostenthese als Hypothese, nicht als Ergebnis kennzeichnen"
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

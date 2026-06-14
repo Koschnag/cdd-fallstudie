@@ -1,0 +1,19 @@
+{
+  "Id": "know-swebench",
+  "Payload": {
+    "Case": "KnowledgeNode",
+    "Fields": {
+      "Item": {
+        "Title": "SWE-bench / SWE-agent",
+        "Source": "https://www.swebench.com/",
+        "MediaType": "link",
+        "Takeaways": [
+          "Test-Pass/Fail als Orakel für Code-Patches",
+          "Gesamtes agentisches-Coding-Paradigma nutzt Verifizierer",
+          "Zeigt: harte Gates skalieren über echte Repos"
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

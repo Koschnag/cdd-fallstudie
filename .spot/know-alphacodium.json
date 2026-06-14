@@ -1,0 +1,19 @@
+{
+  "Id": "know-alphacodium",
+  "Payload": {
+    "Case": "KnowledgeNode",
+    "Fields": {
+      "Item": {
+        "Title": "AlphaCodium (CodiumAI, 2024)",
+        "Source": "https://arxiv.org/abs/2401.08500",
+        "MediaType": "pdf",
+        "Takeaways": [
+          "Viele Kandidaten generieren, gegen Tests filtern",
+          "'Masse mit Tests' schlägt rohe Modellstärke",
+          "Empirischer Beleg für die These im LLM-Zeitalter"
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

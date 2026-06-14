@@ -1,0 +1,16 @@
+{
+  "Id": "adr-005-souveraenitaet",
+  "Payload": {
+    "Case": "DecisionNode",
+    "Fields": {
+      "Item": {
+        "Title": "Mistral-Substitution als Validierung und Souveränitäts-Narrativ",
+        "Context": "Kostenthese + europäische KI-Unabhängigkeit fallen zusammen",
+        "Choice": "Phase 2 ersetzt Claude durch Mistral hinter derselben Provider-Schnittstelle; gemessen wird Konvergenz-Erfolg und Kosten; erzählt wird EU-Modell ersetzt US-Modell",
+        "Consequences": "Doppelter Ertrag: empirischer Beleg und starke Erzählung für Paper und Social",
+        "Supersedes": null
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

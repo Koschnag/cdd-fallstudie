@@ -1,0 +1,24 @@
+{
+  "Id": "term-orakel",
+  "Payload": {
+    "Case": "TermNode",
+    "Fields": {
+      "Item": {
+        "Name": "Orakel",
+        "Definition": "Maschinell und extern entscheidbares Akzeptanzkriterium, das Korrektheit eines Knotens prüft — bei CDD das Konvergenz-Gate",
+        "Synonyms": [
+          "Verifizierer"
+        ],
+        "Relations": [
+          {
+            "Case": "RelatesTo",
+            "Fields": {
+              "Item": "term-konvergenz"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

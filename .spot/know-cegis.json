@@ -1,0 +1,19 @@
+{
+  "Id": "know-cegis",
+  "Payload": {
+    "Case": "KnowledgeNode",
+    "Fields": {
+      "Item": {
+        "Title": "Counterexample-Guided Inductive Synthesis (Solar-Lezama)",
+        "Source": "https://people.csail.mit.edu/asolar/",
+        "MediaType": "pdf",
+        "Takeaways": [
+          "Akademischer Name des Generator-gegen-Verifizierer-Loops",
+          "Sketch-basierte Programm-Synthese",
+          "Stärkster intellektueller Ahn der Kostenthese"
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

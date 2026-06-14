@@ -1,0 +1,41 @@
+\chapter{Methode}
+\label{kap:methode}
+
+\section{Der SPOT}
+Der Single Point of Truth ist ein gerichteter, typisierter Graph. Knotenarten umfassen
+unter anderem \emph{Spec} (Akzeptanzkriterien in Given/When/Then), \emph{Test},
+\emph{Term} (Ontologie mit IsA/PartOf/RelatesTo), \emph{Invariante}, \emph{Risiko},
+\emph{Entscheidung} (ADR) und \emph{Komponente}. Das Modell ist die Quelle; Diagramme,
+Dokumentation und Statusberichte sind Derivate.
+
+\section{Konvergenz}
+Jeder Knoten trägt einen Status, der gemessen wird:
+\begin{description}[leftmargin=2.2cm,style=nextline]
+  \item[Aligned] Modell und Code stimmen nachweislich überein.
+  \item[Diverged] Modell und Code widersprechen sich.
+  \item[Orphaned] Code ohne zugehörigen Modellknoten.
+  \item[Pending] Modellknoten ohne (gemessene) Code-Entsprechung.
+\end{description}
+Entscheidend ist das Prinzip \emph{gemessen, nicht behauptet}: \texttt{sync-code} gleicht
+Komponentenknoten gegen reale Projekt-Referenzen ab, \texttt{sync-tests} prüft, ob
+abgeleitete Test-Knoten echten, markierten Tests entsprechen.
+
+\section{Governance by Invariance}
+Regeln sind selbst Modellknoten. Beispiele: \emph{jede Spec braucht einen Test},
+\emph{kritische Risiken brauchen eine Mitigation}, \emph{jeder Begriff ist definiert}.
+Diese Invarianten werden bei jeder Validierung erzwungen; ein Verstoß ist ein Fehler in
+der CI, kein Hinweis.
+
+\section{Der Zyklus}
+Das Vorgehen ist ein geschlossener Regelkreis:
+\begin{enumerate}
+  \item Anforderung als \emph{Pending}-Spec mit Given/When/Then formulieren.
+  \item \texttt{derive-tests} erzeugt Test-Knoten aus der Spec.
+  \item Code schreiben (F"\# für Modelle, C"\# für Technik).
+  \item \texttt{validate}, \texttt{sync-code}, \texttt{sync-tests} messen Konvergenz.
+  \item Branch $\rightarrow$ Pull Request $\rightarrow$ CI-Gate $\rightarrow$ Squash-Merge.
+\end{enumerate}
+Das Orakel (Schritt 4) ist die Vorbedingung der gesamten Kostenthese: Es muss
+fälschungssicher sein, sonst produziert ein billiges Modell zuverlässig grünen Müll.
+Deshalb werden Tests aus der Spec \emph{abgeleitet} und der Konvergenzstatus nie von Hand
+gesetzt.

@@ -1,0 +1,22 @@
+{
+  "Id": "term-loop-verifizierbar",
+  "Payload": {
+    "Case": "TermNode",
+    "Fields": {
+      "Item": {
+        "Name": "loop-verifizierbar",
+        "Definition": "Anforderung mit billigem, verlässlichem Orakel (deterministisch, testbar) — billig-loopbar mit schwächeren Modellen",
+        "Synonyms": [],
+        "Relations": [
+          {
+            "Case": "IsA",
+            "Fields": {
+              "Item": "term-anforderungsklasse"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

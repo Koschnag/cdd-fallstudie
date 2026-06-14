@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  studie:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 9.0.x
+
+      - name: CDD auschecken (gepinnt — Gate-Werkzeug)
+        uses: actions/checkout@v4
+        with:
+          repository: Koschnag/cong-driven-development
+          ref: v0.3.0
+          path: .cdd
+      - name: Runenruf auschecken (für Ist-Zustand)
+        uses: actions/checkout@v4
+        with:
+          repository: Koschnag/runenruf
+          path: .runenruf
+
+      - name: SPOT validieren + Konvergenz messen
+        run: |
+          dotnet run --project .cdd/src/Cdd.Cli -- validate
+          dotnet run --project .cdd/src/Cdd.Cli -- sync-tests
+
+      - name: Tabellen + Live-Ist-Zustand generieren
+        run: |
+          dotnet fsi scripts/spot2tex.fsx
+          dotnet fsi scripts/ist-zustand.fsx .cdd .runenruf tex/generiert/ist-zustand.tex
+
+      - name: Tests (Kapitel-Belege)
+        run: dotnet test tests/Fallstudie.Tests --nologo
+
+      - name: PDFs kompilieren (Thesis, Paper, Slides — eine Quelle)
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: tex
+          root_file: |
+            fallstudie.tex
+            paper.tex
+            slides.tex
+          latexmk_use_lualatex: true
+
+      - name: PDFs als Artefakt
+        uses: actions/upload-artifact@v4
+        with:
+          name: pdfs
+          path: tex/*.pdf

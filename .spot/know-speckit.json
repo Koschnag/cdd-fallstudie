@@ -1,0 +1,19 @@
+{
+  "Id": "know-speckit",
+  "Payload": {
+    "Case": "KnowledgeNode",
+    "Fields": {
+      "Item": {
+        "Title": "GitHub Spec Kit — spec-driven development (2025)",
+        "Source": "https://github.com/github/spec-kit",
+        "MediaType": "link",
+        "Takeaways": [
+          "Spec→Plan→Tasks→Implement für KI-Agenten",
+          "Sehr nah am Vorgehen",
+          "Abgrenzung: Pipeline statt typisierter SPOT mit Invarianten"
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

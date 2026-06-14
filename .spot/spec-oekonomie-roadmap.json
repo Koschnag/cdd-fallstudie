@@ -1,0 +1,25 @@
+{
+  "Id": "spec-oekonomie-roadmap",
+  "Payload": {
+    "Case": "SpecNode",
+    "Fields": {
+      "Item": {
+        "Title": "Ökonomie mit ehrlicher Roadmap",
+        "Intent": "Kostenthese sauber gestellt, Opus→Mistral als Validierung, offen gekennzeichnet",
+        "Criteria": [
+          {
+            "Given": "der Kostenanspruch",
+            "When": "er dargestellt wird",
+            "Then": "ist als Hypothese mit Metrik und Phase-2-Mistral-Experiment markiert, nicht als belegtes Ergebnis"
+          },
+          {
+            "Given": "die Souveränitäts-Erzählung",
+            "When": "sie auftritt",
+            "Then": "verbindet Kostensenkung mit europäischer KI-Unabhängigkeit"
+          }
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

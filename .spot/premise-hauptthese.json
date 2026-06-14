@@ -1,0 +1,13 @@
+{
+  "Id": "premise-hauptthese",
+  "Payload": {
+    "Case": "PremiseNode",
+    "Fields": {
+      "Item": {
+        "Statement": "Ein billiges, verlässliches Orakel macht den Generator austauschbar: bei festem, maschinell prüfbarem Konvergenzkriterium wird Code-Erzeugung vom Urteilsproblem zum Suchproblem — lösbar durch mehr Versuche statt mehr Intelligenz pro Versuch",
+        "Rationale": "Das ist der ökonomische Kern: Kosten ≈ Kosten/Versuch × erwartete Versuche; ein hartes Gate erlaubt schwächere, billigere Generatoren"
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

@@ -1,0 +1,14 @@
+{
+  "Id": "spec-bedrohungen-test-1",
+  "Payload": {
+    "Case": "TestNode",
+    "Fields": {
+      "Item": {
+        "SpecRef": "spec-bedrohungen",
+        "Name": "Bedrohungen der G\u00FCltigkeit benannt \u2014 when es gepr\u00FCft wird then nennt Orakel-Problem, Pflegekosten, Komposition, MDA-Wiederholung und externe Validit\u00E4t",
+        "Derived": true
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

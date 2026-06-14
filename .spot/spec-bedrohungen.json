@@ -1,0 +1,25 @@
+{
+  "Id": "spec-bedrohungen",
+  "Payload": {
+    "Case": "SpecNode",
+    "Fields": {
+      "Item": {
+        "Title": "Bedrohungen der Gültigkeit benannt",
+        "Intent": "Threats to Validity sind explizit und mit Gegenmaßnahmen versehen",
+        "Criteria": [
+          {
+            "Given": "das Threats-Kapitel",
+            "When": "es geprüft wird",
+            "Then": "nennt Orakel-Problem, Pflegekosten, Komposition, MDA-Wiederholung und externe Validität"
+          },
+          {
+            "Given": "jede kritische Bedrohung",
+            "When": "sie gelistet wird",
+            "Then": "trägt eine Gegenmaßnahme"
+          }
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

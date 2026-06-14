@@ -1,0 +1,16 @@
+{
+  "Id": "adr-002-baseline",
+  "Payload": {
+    "Case": "DecisionNode",
+    "Fields": {
+      "Item": {
+        "Title": "Baseline = iteratives Agentic Coding",
+        "Context": "Ohne fairen Kontrollarm ist kein Überlegenheits-Claim haltbar",
+        "Choice": "Kontrollgruppe: dasselbe Feature ohne SPOT/Gate von einem Agenten gebaut; verglichen werden Kosten bis grün und Defektrate",
+        "Consequences": "Erhöht Aufwand, ist aber Pflicht für wissenschaftliche Gültigkeit",
+        "Supersedes": null
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

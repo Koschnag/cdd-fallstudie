@@ -1,0 +1,14 @@
+{
+  "Id": "spec-ist-zustand-live-test-2",
+  "Payload": {
+    "Case": "TestNode",
+    "Fields": {
+      "Item": {
+        "SpecRef": "spec-ist-zustand-live",
+        "Name": "Ist-Zustand live eingebettet \u2014 when neu generiert wird then \u00E4ndert sich die Zahl im PDF entsprechend",
+        "Derived": true
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

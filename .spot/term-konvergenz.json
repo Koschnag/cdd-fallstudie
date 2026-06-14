@@ -1,0 +1,24 @@
+{
+  "Id": "term-konvergenz",
+  "Payload": {
+    "Case": "TermNode",
+    "Fields": {
+      "Item": {
+        "Name": "Konvergenz",
+        "Definition": "Gemessener Deckungsgrad zwischen Modell und Code je Knoten: Aligned, Diverged, Orphaned oder Pending — gemessen, nicht behauptet",
+        "Synonyms": [
+          "Convergence"
+        ],
+        "Relations": [
+          {
+            "Case": "RelatesTo",
+            "Fields": {
+              "Item": "term-spot"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

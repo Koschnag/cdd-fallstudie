@@ -1,0 +1,13 @@
+{
+  "Id": "premise-dogfood",
+  "Payload": {
+    "Case": "PremiseNode",
+    "Fields": {
+      "Item": {
+        "Statement": "Die Fallstudie wird selbst mit CDD gebaut: ein SPOT als Quelle, daraus abgeleitet Thesis, Paper, Slides, Social — mit live eingebettetem Ist-Zustand beider Projekte",
+        "Rationale": "Die Arbeit beweist die Methode rekursiv; Drift zwischen Behauptung und Realität wird durch Generierung unmöglich"
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

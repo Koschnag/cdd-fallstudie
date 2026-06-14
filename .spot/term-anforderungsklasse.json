@@ -1,0 +1,15 @@
+{
+  "Id": "term-anforderungsklasse",
+  "Payload": {
+    "Case": "TermNode",
+    "Fields": {
+      "Item": {
+        "Name": "Anforderungsklasse",
+        "Definition": "Oberklasse für die Verifizierbarkeit einer Anforderung",
+        "Synonyms": [],
+        "Relations": []
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

@@ -1,0 +1,14 @@
+{
+  "Id": "spec-beleg-dogfooding-test-1",
+  "Payload": {
+    "Case": "TestNode",
+    "Fields": {
+      "Item": {
+        "SpecRef": "spec-beleg-dogfooding",
+        "Name": "Dogfooding belegt \u2014 when er gepr\u00FCft wird then zitiert konkrete Funde (z. B. sync scannt tools/ nach Runenruf-Bedarf) mit Repo-Referenz",
+        "Derived": true
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

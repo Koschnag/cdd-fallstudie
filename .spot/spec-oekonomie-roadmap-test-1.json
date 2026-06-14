@@ -1,0 +1,14 @@
+{
+  "Id": "spec-oekonomie-roadmap-test-1",
+  "Payload": {
+    "Case": "TestNode",
+    "Fields": {
+      "Item": {
+        "SpecRef": "spec-oekonomie-roadmap",
+        "Name": "\u00D6konomie mit ehrlicher Roadmap \u2014 when er dargestellt wird then ist als Hypothese mit Metrik und Phase-2-Mistral-Experiment markiert, nicht als belegtes Ergebnis",
+        "Derived": true
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

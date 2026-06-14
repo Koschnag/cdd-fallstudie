@@ -1,0 +1,14 @@
+{
+  "Id": "spec-beleg-dogfooding-test-2",
+  "Payload": {
+    "Case": "TestNode",
+    "Fields": {
+      "Item": {
+        "SpecRef": "spec-beleg-dogfooding",
+        "Name": "Dogfooding belegt \u2014 when es betrachtet wird then ist als CI-validiertes .spot/ nachgewiesen",
+        "Derived": true
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

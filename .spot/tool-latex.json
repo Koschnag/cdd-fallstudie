@@ -1,0 +1,14 @@
+{
+  "Id": "tool-latex",
+  "Payload": {
+    "Case": "ToolNode",
+    "Fields": {
+      "Item": {
+        "Name": "LaTeX (KOMA-Script)",
+        "Purpose": "Satz der Masterarbeit/des Papers; CI kompiliert zu PDF-Releases",
+        "Endpoint": null
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

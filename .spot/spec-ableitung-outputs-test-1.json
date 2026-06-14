@@ -1,0 +1,14 @@
+{
+  "Id": "spec-ableitung-outputs-test-1",
+  "Payload": {
+    "Case": "TestNode",
+    "Fields": {
+      "Item": {
+        "SpecRef": "spec-ableitung-outputs",
+        "Name": "Eine Quelle, mehrere Ausgaben \u2014 when Thesis und Paper gebaut werden then verwenden beide dieselben Kapitel-Quelldateien",
+        "Derived": true
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

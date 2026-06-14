@@ -1,0 +1,18 @@
+\chapter{Stand der Technik}
+\label{kap:sdw}
+
+Jeder einzelne Strang des Ansatzes hat tiefe Vorläufer; neu ist die Synthese. Die
+folgende Landkarte ist aus den \texttt{Knowledge}-Knoten des SPOT generiert
+(Spec \texttt{spec-stand-der-technik}).
+
+\input{generiert/standderwerk}
+
+\section{Abgrenzung}
+Der \emph{direkteste Ahn} ist die Model-Driven Architecture (MDA): UML-Modelle, aus denen
+Code entsteht, mit dem Versprechen des Round-Trip-Engineering. MDA scheiterte berüchtigt
+an der \emph{Drift} --- Modell und Code liefen auseinander, weil ihre Synchronisierung
+manuell und teuer blieb. Genau hier liegt die Neuheit von CDD: Konvergenz wird nicht
+gepflegt, sondern \emph{gemessen} und in der CI erzwungen. Gegenüber den zeitgenössischen,
+spec-zentrischen Werkzeugen (Tessl, Amazon Kiro, GitHub Spec Kit) unterscheidet sich CDD
+durch den \emph{typisierten} Modellgraphen mit Invarianten und durch die Konvergenz als
+gemessene Metrik statt einer reinen Spec-zu-Code-Pipeline.

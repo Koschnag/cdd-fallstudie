@@ -1,0 +1,19 @@
+% generiert von spot2tex.fsx
+\begin{longtable}{p{0.30\textwidth}p{0.62\textwidth}}
+\toprule
+\textbf{Ansatz} & \textbf{Bezug \& Abgrenzung} \\ \midrule
+\endhead
+\textbf{AlphaCodium (CodiumAI, 2024)} & Viele Kandidaten generieren, gegen Tests filtern; 'Masse mit Tests' schlägt rohe Modellstärke; Empirischer Beleg für die These im LLM-Zeitalter \\ \addlinespace
+\textbf{Amazon Kiro — spec-driven agentic IDE (2025)} & Requirements→Design→Implementierung; Produktnaher zeitgenössischer Versuch; Abgrenzung: kein gemessenes Konvergenz-Mittel über Modellgraph \\ \addlinespace
+\textbf{Behaviour-Driven Development / Gherkin} & Given/When/Then ist wörtlich CDDs Spec-Form; Ausführbare Akzeptanzkriterien seit \textasciitilde{}2010 Standard; Es fehlt: Modellgraph, LLM, Konvergenz über das ganze Modell \\ \addlinespace
+\textbf{Counterexample-Guided Inductive Synthesis (Solar-Lezama)} & Akademischer Name des Generator-gegen-Verifizierer-Loops; Sketch-basierte Programm-Synthese; Stärkster intellektueller Ahn der Kostenthese \\ \addlinespace
+\textbf{Design by Contract (Meyer, Eiffel)} & Vor-/Nachbedingungen und Invarianten im Code; Invariante als Orakel — CDDs Governance by Invariance im Kleinen \\ \addlinespace
+\textbf{Formale Methoden: TLA+, Alloy, Dafny} & Maschinenprüfbare Specs als Korrektheits-Gate; Von Amazon produktiv genutzt (TLA+); Schwer/nischig, kein Massengenerator — aber Prinzip-Ahn \\ \addlinespace
+\textbf{GitHub Spec Kit — spec-driven development (2025)} & Spec→Plan→Tasks→Implement für KI-Agenten; Sehr nah am Vorgehen; Abgrenzung: Pipeline statt typisierter SPOT mit Invarianten \\ \addlinespace
+\textbf{Model-Driven Architecture (OMG)} & Direktester Ahn: UML→Code, Round-Trip; Gescheitert an Drift (Modell≠Code, manuelle Pflege); CDD-Abgrenzung: Konvergenz wird automatisch gemessen und CI-gegated \\ \addlinespace
+\textbf{Property-based Testing (QuickCheck, Hypothesis)} & Eingaben generieren, Invarianten prüfen; Invariante statt Beispiel als Orakel; Echo in CDDs Invarianten-Knoten \\ \addlinespace
+\textbf{SWE-bench / SWE-agent} & Test-Pass/Fail als Orakel für Code-Patches; Gesamtes agentisches-Coding-Paradigma nutzt Verifizierer; Zeigt: harte Gates skalieren über echte Repos \\ \addlinespace
+\textbf{Specification by Example (Gojko Adzic)} & Spezifikation als lebende Dokumentation; ATDD: Akzeptanztests treiben Entwicklung; Vorläufer der 'Spec ist die Wahrheit'-Idee \\ \addlinespace
+\textbf{Tessl — AI-native / spec-centric development} & Spec als dauerhaftes Artefakt, Code als Derivat; Nächste lebende Vision zu CDDs 'Doku wird Modell'; Abgrenzung nötig: CDD hat typisierten Graphen + gemessene Konvergenz \\ \addlinespace
+\bottomrule
+\end{longtable}

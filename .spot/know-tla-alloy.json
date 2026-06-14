@@ -1,0 +1,19 @@
+{
+  "Id": "know-tla-alloy",
+  "Payload": {
+    "Case": "KnowledgeNode",
+    "Fields": {
+      "Item": {
+        "Title": "Formale Methoden: TLA+, Alloy, Dafny",
+        "Source": "https://lamport.azurewebsites.net/tla/tla.html",
+        "MediaType": "link",
+        "Takeaways": [
+          "Maschinenprüfbare Specs als Korrektheits-Gate",
+          "Von Amazon produktiv genutzt (TLA+)",
+          "Schwer/nischig, kein Massengenerator — aber Prinzip-Ahn"
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

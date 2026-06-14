@@ -1,0 +1,29 @@
+\chapter{Einleitung}
+
+\section{Problem}
+KI-gestützte Softwareentwicklung folgt heute überwiegend einem \emph{iterativen,
+agentischen} Muster: Ein Sprachmodell schreibt Code, betrachtet das Ergebnis, korrigiert,
+wiederholt. Die Qualität dieses Vorgehens skaliert unmittelbar mit der Stärke (und damit
+den Kosten) des eingesetzten Frontier-Modells. Drei Probleme folgen daraus: hohe und
+dauerhafte Modellkosten, ein flüchtiges Vorgehen ohne dauerhaftes Modell des Systems, und
+eine Dokumentation, die der Realität stets hinterherläuft.
+
+\section{Idee}
+Diese Arbeit verfolgt eine Gegenthese: Wenn Korrektheit \emph{maschinell und extern}
+entscheidbar ist, wird die Erzeugung von Code von einem \emph{Urteilsproblem} zu einem
+\emph{Suchproblem mit Orakel}. Suchprobleme mit billigem Orakel löst man durch mehr
+Versuche statt durch mehr Intelligenz pro Versuch. Der Ansatz \emph{cong-driven-development}
+(CDD) macht dieses Orakel konkret: ein typisierter Modellgraph (der \emph{Single Point of
+Truth}, SPOT) vereint Spezifikation, Tests, Ontologie, Invarianten, Risiken und
+Entscheidungen; ein \emph{Konvergenz}-Maß misst pro Knoten, ob Code und Modell
+übereinstimmen; ein CI-Gate erzwingt es.
+
+\section{Beitrag}
+Die Arbeit leistet (1) eine präzise Formulierung der ökonomischen Kernhypothese, (2) eine
+Abgrenzung gegen die Vorläufer (insbesondere Model-Driven Architecture), (3) den Nachweis
+des Ansatzes an zwei real gebauten, öffentlichen Projekten und (4) eine ehrliche
+Bedrohungsanalyse samt geplanter empirischer Validierung. Bemerkenswert ist die
+Selbstanwendung: Diese Fallstudie ist selbst ein CDD-Projekt --- ihr SPOT umfasst die
+hier vertretenen Thesen, und ihre Kennzahlen werden live aus den untersuchten Projekten
+generiert (Stand: CDD \istCddKnoten{} Knoten, Commit \texttt{\istCddSha}; Runenruf
+\istRunenrufKnoten{} Knoten, Commit \texttt{\istRunenrufSha}).

@@ -1,0 +1,46 @@
+% Treiber: Masterarbeit/Report. Paper und Slides inkludieren dieselben Kapitel (adr-004).
+\documentclass[11pt,a4paper,ngerman,bibliography=totoc]{scrreprt}
+\input{praeambel}
+\usepackage[backend=biber,style=numeric,sorting=nyt]{biblatex}
+\addbibresource{literatur.bib}
+
+\titlehead{\centering\color{cddblau}\textbf{cong-driven-development}}
+\subject{Fallstudie}
+\title{Spec-, Modell- und Konvergenz-getriebene Software\-entwicklung mit LLMs}
+\subtitle{Ein typisierter Single Point of Truth als geschlossener Regelkreis gegen Modell-Code-Drift}
+\author{Koschnag}
+\date{Generiert am \istStudieGeneriert}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+Iteratives „Agentic Coding`` skaliert mit der Stärke des Sprachmodells. Diese Arbeit
+untersucht eine Alternative: einen \emph{spec-, modell- und konvergenz-getriebenen}
+Ansatz (\emph{cong-driven-development}, CDD), in dem ein typisierter Modellgraph --- der
+\emph{Single Point of Truth} (SPOT) --- Spezifikation, Tests, Ontologie, Invarianten,
+Risiken und Entscheidungen vereint. Korrektheit wird nicht behauptet, sondern als
+\emph{Konvergenz} zwischen Modell und Code maschinell gemessen und in der CI erzwungen.
+Die zentrale Hypothese: Ein billiges, fälschungssicheres Orakel macht den Generator
+austauschbar --- bei festem Konvergenzkriterium wird Code\-erzeugung vom Urteils- zum
+Suchproblem und damit mit günstigeren Modellen plus Wiederholung lösbar.
+Belegt wird der Ansatz an zwei Projekten: dem Werkzeug CDD selbst (\istCddKnoten{} Modellknoten)
+und einem daraus abgeleiteten Spiel, \emph{Runenruf} (\istRunenrufSpecs{} Specs,
+\istRunenrufTests{} abgeleitete Tests). Die Kosten-These wird ehrlich als noch nicht
+empirisch gemessene Hypothese gekennzeichnet; ihre Validierung über die Substitution von
+Claude durch das europäische Modell Mistral ist als Phase~2 spezifiziert.
+\end{abstract}
+
+\tableofcontents
+
+\include{kapitel/01-einleitung}
+\include{kapitel/02-stand-der-technik}
+\include{kapitel/03-methode}
+\include{kapitel/04-fallprojekte}
+\include{kapitel/05-oekonomie}
+\include{kapitel/06-bedrohungen}
+\include{kapitel/07-fazit}
+
+\printbibliography
+\end{document}

@@ -1,0 +1,39 @@
+\chapter{Ökonomie und Modell-Tiering}
+\label{kap:oekonomie}
+
+\section{Die Kostengleichung}
+Der ökonomische Kern lautet:
+\[ \text{Kosten} \approx \text{Kosten}_{\text{pro Versuch}} \times \mathbb{E}[\text{Versuche bis grün}]. \]
+Ein Frontier-Modell ist teuer pro Versuch, braucht aber wenige. Ein Mid-Modell ist billig
+pro Versuch, braucht mehr. Das Produkt kann zugunsten des Mid-Modells kippen --- unter
+Bedingungen.
+
+\section{Reasoning wird verlagert, nicht eliminiert}
+Die Formulierung „keine Intelligenz, nur Masse`` ist irreführend. Das Denken wird
+\emph{nach vorn ins Modell verlagert}: teures Urteil einmal in Spec, Ontologie und
+Invarianten, danach billige Implementierung beliebig oft gegen einen grünbaren Vertrag.
+Daraus folgt \emph{Modell-Tiering} statt Einheitsmodell: Frontier für Spec-Autorenschaft
+und harte Fehler, Mid für Implementierung gegen ein Orakel, Tiny für Mechanik. Die
+SPOT-Zerlegung ist der Hebel, der Aufgaben klein genug macht, dass ein schwächeres Modell
+sie trifft.
+
+\section{Anforderungsklassen}
+Nicht jede Anforderung hat ein billiges Orakel. Die folgende Taxonomie (generiert aus den
+\texttt{Term}-Knoten) trennt, was loop-verifizierbar ist, von dem, was menschliches oder
+Frontier-Urteil verlangt:
+
+\input{generiert/taxonomie}
+
+\noindent Perzeptuelle und hardware-abhängige Anforderungen --- etwa „klingt die Musik
+gut`` oder „rendert es auf echter GPU`` --- bleiben bewusst \emph{Pending}. Sie sind kein
+Versagen, sondern Daten über die Reichweite des Ansatzes.
+
+\section{Roadmap und ehrlicher Status}
+Die Kostenthese ist in dieser Arbeit eine \emph{Hypothese}, kein gemessenes Ergebnis:
+Bislang hat ein Frontier-Modell (Claude Opus) die Arbeit geleistet. Die Validierung ist
+zweiphasig spezifiziert (Spec \texttt{spec-oekonomie-roadmap}): Phase~1 sichert mit Opus
+ein stabiles Produkt; Phase~2 ersetzt Claude durch das europäische Modell \emph{Mistral}
+hinter derselben Provider-Schnittstelle und macht den Frontier-Anbieter optional. Diese
+Substitution \emph{ist} das Experiment --- gemessen werden Konvergenz-Erfolg, Versuche und
+Tokens je Spec --- und zugleich der Beleg für europäische KI-Souveränität: ein US-Modell
+wird durch ein europäisches ersetzt, ohne das Konvergenzkriterium zu senken.

@@ -1,0 +1,14 @@
+{
+  "Id": "spec-bedrohungen-test-2",
+  "Payload": {
+    "Case": "TestNode",
+    "Fields": {
+      "Item": {
+        "SpecRef": "spec-bedrohungen",
+        "Name": "Bedrohungen der G\u00FCltigkeit benannt \u2014 when sie gelistet wird then tr\u00E4gt eine Gegenma\u00DFnahme",
+        "Derived": true
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

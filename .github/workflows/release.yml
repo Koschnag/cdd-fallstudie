@@ -1,0 +1,68 @@
+name: Release
+
+# Tag v* → CDD-Gate → kompilierte PDFs (Thesis, Paper, Slides) als GitHub-Release.
+# Plan (SPOT) und Auslieferung (PDF) synchron — wie bei den anderen CDD-Projekten.
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 9.0.x
+
+      - name: CDD auschecken (gepinnt)
+        uses: actions/checkout@v4
+        with:
+          repository: Koschnag/cong-driven-development
+          ref: v0.3.0
+          path: .cdd
+      - name: Runenruf auschecken
+        uses: actions/checkout@v4
+        with:
+          repository: Koschnag/runenruf
+          path: .runenruf
+
+      - name: Gate — Modell konvergiert?
+        run: |
+          dotnet run --project .cdd/src/Cdd.Cli -- validate
+          dotnet run --project .cdd/src/Cdd.Cli -- sync-tests
+          dotnet test tests/Fallstudie.Tests --nologo
+
+      - name: Generieren
+        run: |
+          dotnet fsi scripts/spot2tex.fsx
+          dotnet fsi scripts/ist-zustand.fsx .cdd .runenruf tex/generiert/ist-zustand.tex
+
+      - name: PDFs kompilieren
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: tex
+          root_file: |
+            fallstudie.tex
+            paper.tex
+            slides.tex
+          latexmk_use_lualatex: true
+
+      - name: Umbenennen mit Version
+        run: |
+          V=${GITHUB_REF_NAME}
+          mkdir -p dist
+          cp tex/fallstudie.pdf dist/cdd-fallstudie-${V}.pdf
+          cp tex/paper.pdf      dist/cdd-paper-${V}.pdf
+          cp tex/slides.pdf     dist/cdd-slides-${V}.pdf
+
+      - name: Release veröffentlichen
+        uses: softprops/action-gh-release@v2
+        with:
+          name: Fallstudie ${{ github.ref_name }}
+          files: dist/*.pdf
+          fail_on_unmatched_files: true

@@ -1,0 +1,19 @@
+{
+  "Id": "know-spec-by-example",
+  "Payload": {
+    "Case": "KnowledgeNode",
+    "Fields": {
+      "Item": {
+        "Title": "Specification by Example (Gojko Adzic)",
+        "Source": "ISBN 9781617290084",
+        "MediaType": "book",
+        "Takeaways": [
+          "Spezifikation als lebende Dokumentation",
+          "ATDD: Akzeptanztests treiben Entwicklung",
+          "Vorläufer der 'Spec ist die Wahrheit'-Idee"
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

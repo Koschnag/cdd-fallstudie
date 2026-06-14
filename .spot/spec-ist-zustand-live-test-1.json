@@ -1,0 +1,14 @@
+{
+  "Id": "spec-ist-zustand-live-test-1",
+  "Payload": {
+    "Case": "TestNode",
+    "Fields": {
+      "Item": {
+        "SpecRef": "spec-ist-zustand-live",
+        "Name": "Ist-Zustand live eingebettet \u2014 when das Dokument gebaut wird then stammen aus einem Generator \u00FCber die echten .spot/-St\u00E4nde, nicht aus Handeingabe",
+        "Derived": true
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

@@ -1,0 +1,25 @@
+{
+  "Id": "spec-ableitung-outputs",
+  "Payload": {
+    "Case": "SpecNode",
+    "Fields": {
+      "Item": {
+        "Title": "Eine Quelle, mehrere Ausgaben",
+        "Intent": "Aus einem SPOT/Quelltext entstehen Thesis, Paper, Slides, Social",
+        "Criteria": [
+          {
+            "Given": "die gemeinsamen Kapitel",
+            "When": "Thesis und Paper gebaut werden",
+            "Then": "verwenden beide dieselben Kapitel-Quelldateien"
+          },
+          {
+            "Given": "eine inhaltliche Korrektur",
+            "When": "sie an einer Stelle erfolgt",
+            "Then": "erscheint sie in allen abgeleiteten Ausgaben"
+          }
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

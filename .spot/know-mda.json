@@ -1,0 +1,19 @@
+{
+  "Id": "know-mda",
+  "Payload": {
+    "Case": "KnowledgeNode",
+    "Fields": {
+      "Item": {
+        "Title": "Model-Driven Architecture (OMG)",
+        "Source": "https://www.omg.org/mda/",
+        "MediaType": "link",
+        "Takeaways": [
+          "Direktester Ahn: UML→Code, Round-Trip",
+          "Gescheitert an Drift (Modell≠Code, manuelle Pflege)",
+          "CDD-Abgrenzung: Konvergenz wird automatisch gemessen und CI-gegated"
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

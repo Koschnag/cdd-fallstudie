@@ -1,0 +1,13 @@
+{
+  "Id": "premise-reasoning-verlagert",
+  "Payload": {
+    "Case": "PremiseNode",
+    "Fields": {
+      "Item": {
+        "Statement": "Reasoning wird nicht eliminiert, sondern nach vorn ins Modell verlagert und amortisiert: teures Denken einmal in Spec/Ontologie/Invarianten, billige Implementierung beliebig oft dagegen",
+        "Rationale": "Korrigiert das Missverständnis 'keine Intelligenz, nur Masse'; rechtfertigt Modell-Tiering statt Einheitsmodell"
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

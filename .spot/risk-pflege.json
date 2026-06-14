@@ -1,0 +1,15 @@
+{
+  "Id": "risk-pflege",
+  "Payload": {
+    "Case": "RiskNode",
+    "Fields": {
+      "Item": {
+        "Statement": "SPOT-Pflege wird teurer als der Code, den er erzeugt — die zentrale ökonomische Bedrohung",
+        "Likelihood": "Medium",
+        "Impact": "Critical",
+        "Mitigation": "Alles Ableitbare wird abgeleitet (Tests, Diagramme, Doku); Pflegekosten in der Ökonomie-Rechnung gegen die Ersparnis netten und ausweisen"
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

@@ -1,0 +1,17 @@
+{
+  "Id": "term-cdd",
+  "Payload": {
+    "Case": "TermNode",
+    "Fields": {
+      "Item": {
+        "Name": "CDD",
+        "Definition": "cong-driven-development: spec-, modell- und konvergenzgetriebener Entwicklungsansatz mit einem SPOT als zentralem Modellgraphen",
+        "Synonyms": [
+          "cong-driven-development"
+        ],
+        "Relations": []
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

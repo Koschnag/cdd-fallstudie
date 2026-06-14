@@ -1,0 +1,32 @@
+\documentclass[ngerman,aspectratio=169]{beamer}
+\usetheme{metropolis}
+\usepackage[ngerman]{babel}
+\usepackage{fontspec}
+\input{generiert/ist-zustand}
+\title{cong-driven-development}
+\subtitle{Spec → Modell → gemessene Konvergenz → LLM-Loop}
+\author{Koschnag}
+\date{\istStudieGeneriert}
+\begin{document}
+\maketitle
+\begin{frame}{Die These}
+  Ein billiges, fälschungssicheres \alert{Orakel} macht den Generator austauschbar:
+  bei festem Konvergenzkriterium wird Code\-erzeugung vom \emph{Urteils-} zum
+  \emph{Suchproblem} --- lösbar mit billigeren Modellen + Wiederholung.
+\end{frame}
+\begin{frame}{Der SPOT}
+  Ein typisierter Graph: Spec, Test, Ontologie, Invariante, Risiko, Entscheidung.
+  Korrektheit wird \alert{gemessen, nicht behauptet}.
+\end{frame}
+\begin{frame}{Belege}
+  \begin{itemize}
+    \item Werkzeug CDD: \istCddKnoten{} Knoten, CI-validiert.
+    \item Spiel Runenruf: \istRunenrufSpecs{} Specs, \istRunenrufTests{} Tests, Release durch CDD-Gate.
+    \item Ko-Evolution: das abgeleitete Projekt verbessert das Werkzeug.
+  \end{itemize}
+\end{frame}
+\begin{frame}{Roadmap}
+  Phase 1: Opus für ein stabiles Produkt. \\
+  Phase 2: \alert{Mistral} ersetzt Claude --- Kostenbeleg \emph{und} EU-Souveränität.
+\end{frame}
+\end{document}

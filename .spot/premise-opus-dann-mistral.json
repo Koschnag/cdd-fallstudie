@@ -1,0 +1,13 @@
+{
+  "Id": "premise-opus-dann-mistral",
+  "Payload": {
+    "Case": "PremiseNode",
+    "Fields": {
+      "Item": {
+        "Statement": "Phase 1: ausschließlich Opus für ein stabiles, fertiges Produkt. Phase 2: Mistral (europäische, günstige KI) ersetzt Claude bzw. macht es optional — das ist zugleich das Kostenexperiment und der Souveränitäts-Beleg",
+        "Rationale": "Erst Qualität sichern, dann Kosten/Souveränität validieren; die Substitution IST der empirische Test der Hauptthese"
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

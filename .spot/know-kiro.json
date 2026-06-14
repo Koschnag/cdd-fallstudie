@@ -1,0 +1,19 @@
+{
+  "Id": "know-kiro",
+  "Payload": {
+    "Case": "KnowledgeNode",
+    "Fields": {
+      "Item": {
+        "Title": "Amazon Kiro — spec-driven agentic IDE (2025)",
+        "Source": "https://kiro.dev/",
+        "MediaType": "link",
+        "Takeaways": [
+          "Requirements→Design→Implementierung",
+          "Produktnaher zeitgenössischer Versuch",
+          "Abgrenzung: kein gemessenes Konvergenz-Mittel über Modellgraph"
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

@@ -1,0 +1,14 @@
+{
+  "Id": "spec-methode-reproduzierbar-test-2",
+  "Payload": {
+    "Case": "TestNode",
+    "Fields": {
+      "Item": {
+        "SpecRef": "spec-methode-reproduzierbar",
+        "Name": "Methode reproduzierbar beschrieben \u2014 when sie nachgeschlagen wird then ist Aligned/Diverged/Orphaned/Pending operational definiert",
+        "Derived": true
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

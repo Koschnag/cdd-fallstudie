@@ -1,0 +1,16 @@
+{
+  "Id": "adr-001-claim",
+  "Payload": {
+    "Case": "DecisionNode",
+    "Fields": {
+      "Item": {
+        "Title": "Primärer, falsifizierbarer Hauptanspruch",
+        "Context": "Mehrere Ansprüche möglich (Kosten/Hebel/Qualität), jeder braucht anderen Beleg",
+        "Choice": "Primär: 'Bei loop-verifizierbaren Specs sind die Gesamtkosten bis Konvergenz mit Mid-Modell+Loop niedriger als mit Frontier.' Hebel- und Qualitätsanspruch sekundär",
+        "Consequences": "Klar messbar über das automatische Gate; alles andere ordnet sich unter",
+        "Supersedes": null
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

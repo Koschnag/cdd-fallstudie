@@ -1,0 +1,25 @@
+{
+  "Id": "spec-stand-der-technik",
+  "Payload": {
+    "Case": "SpecNode",
+    "Fields": {
+      "Item": {
+        "Title": "Stand der Technik vollständig und abgegrenzt",
+        "Intent": "Related Work deckt alle Stränge ab und positioniert die Neuheit",
+        "Criteria": [
+          {
+            "Given": "die Literaturlandkarte",
+            "When": "das Kapitel generiert wird",
+            "Then": "nennt es MDA, BDD, CEGIS, formale Methoden und die lebenden Verwandten (Tessl/Kiro/Spec Kit)"
+          },
+          {
+            "Given": "die Abgrenzung",
+            "When": "sie formuliert wird",
+            "Then": "benennt sie die Neuheit: typisierter SPOT + gemessene Konvergenz gegen Drift"
+          }
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

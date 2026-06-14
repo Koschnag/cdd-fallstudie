@@ -1,0 +1,14 @@
+{
+  "Id": "spec-stand-der-technik-test-2",
+  "Payload": {
+    "Case": "TestNode",
+    "Fields": {
+      "Item": {
+        "SpecRef": "spec-stand-der-technik",
+        "Name": "Stand der Technik vollst\u00E4ndig und abgegrenzt \u2014 when sie formuliert wird then benennt sie die Neuheit: typisierter SPOT \u002B gemessene Konvergenz gegen Drift",
+        "Derived": true
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

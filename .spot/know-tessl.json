@@ -1,0 +1,19 @@
+{
+  "Id": "know-tessl",
+  "Payload": {
+    "Case": "KnowledgeNode",
+    "Fields": {
+      "Item": {
+        "Title": "Tessl — AI-native / spec-centric development",
+        "Source": "https://www.tessl.io/",
+        "MediaType": "link",
+        "Takeaways": [
+          "Spec als dauerhaftes Artefakt, Code als Derivat",
+          "Nächste lebende Vision zu CDDs 'Doku wird Modell'",
+          "Abgrenzung nötig: CDD hat typisierten Graphen + gemessene Konvergenz"
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

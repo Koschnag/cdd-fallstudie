@@ -1,0 +1,16 @@
+{
+  "Id": "adr-004-single-source",
+  "Payload": {
+    "Case": "DecisionNode",
+    "Fields": {
+      "Item": {
+        "Title": "Ein SPOT → mehrere abgeleitete Ausgaben",
+        "Context": "Masterarbeit, Paper, Präsentation und Social aus einer Quelle, in LaTeX, mit Ist-Zustand",
+        "Choice": "SPOT + handgeschriebene Kapitel als gemeinsame Quelle; Treiber-Dokumente (thesis/paper/slides) inkludieren dieselben Kapitel und SPOT-generierten Tabellen",
+        "Consequences": "Keine Drift zwischen den Ausgaben; eine Änderung wirkt überall",
+        "Supersedes": null
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

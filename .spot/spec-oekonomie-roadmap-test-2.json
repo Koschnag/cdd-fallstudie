@@ -1,0 +1,14 @@
+{
+  "Id": "spec-oekonomie-roadmap-test-2",
+  "Payload": {
+    "Case": "TestNode",
+    "Fields": {
+      "Item": {
+        "SpecRef": "spec-oekonomie-roadmap",
+        "Name": "\u00D6konomie mit ehrlicher Roadmap \u2014 when sie auftritt then verbindet Kostensenkung mit europ\u00E4ischer KI-Unabh\u00E4ngigkeit",
+        "Derived": true
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

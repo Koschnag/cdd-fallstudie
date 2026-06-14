@@ -1,0 +1,18 @@
+{
+  "Id": "know-dbc-eiffel",
+  "Payload": {
+    "Case": "KnowledgeNode",
+    "Fields": {
+      "Item": {
+        "Title": "Design by Contract (Meyer, Eiffel)",
+        "Source": "ISBN 9780136291558",
+        "MediaType": "book",
+        "Takeaways": [
+          "Vor-/Nachbedingungen und Invarianten im Code",
+          "Invariante als Orakel — CDDs Governance by Invariance im Kleinen"
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

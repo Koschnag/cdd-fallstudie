@@ -1,0 +1,28 @@
+% Gemeinsame Präambel — von Thesis, Paper und Slides geteilt (adr-004-single-source).
+\usepackage[ngerman]{babel}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{csquotes}
+\usepackage{enumitem}
+\usepackage{listings}
+
+\definecolor{cddblau}{HTML}{007ACC}
+\definecolor{cddgrau}{HTML}{2D2D30}
+
+\lstset{
+  basicstyle=\ttfamily\small,
+  keywordstyle=\color{cddblau},
+  commentstyle=\color{gray},
+  breaklines=true,
+  frame=single,
+  rulecolor=\color{lightgray},
+  showstringspaces=false,
+}
+
+% Live-Ist-Zustand (generiert) — macht echte Zahlen als Makros verfügbar.
+\input{generiert/ist-zustand}

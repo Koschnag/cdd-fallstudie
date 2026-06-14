@@ -1,0 +1,22 @@
+{
+  "Id": "term-governance",
+  "Payload": {
+    "Case": "TermNode",
+    "Fields": {
+      "Item": {
+        "Name": "Governance by Invariance",
+        "Definition": "Regeln sind selbst Modellknoten (Invarianten) und werden bei jeder Validierung erzwungen",
+        "Synonyms": [],
+        "Relations": [
+          {
+            "Case": "RelatesTo",
+            "Fields": {
+              "Item": "term-spot"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}
