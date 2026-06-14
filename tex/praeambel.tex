@@ -1,7 +1,18 @@
 % Gemeinsame Präambel — von Thesis, Paper und Slides geteilt (adr-004-single-source).
 \usepackage[ngerman]{babel}
 \usepackage{fontspec}
+\usepackage{amsmath,amssymb}
 \usepackage{microtype}
+% Unicode-Symbole, die aus SPOT-Inhalten in den Satz fließen (Latin Modern kennt sie nicht).
+\usepackage{newunicodechar}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{←}{\ensuremath{\leftarrow}}
+\newunicodechar{⇒}{\ensuremath{\Rightarrow}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≥}{\ensuremath{\geq}}
 \usepackage{booktabs}
 \usepackage{longtable}
 \usepackage{xcolor}
