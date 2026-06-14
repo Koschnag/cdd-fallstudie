@@ -1,14 +1,16 @@
+% Paper-Treiber: kompaktes Paper aus denselben Kapiteln (adr-004 — eine Quelle, mehrere Ausgaben).
 \documentclass[10pt,a4paper,ngerman,twocolumn]{scrartcl}
 \input{praeambel}
+\newcommand{\kapitel}[1]{\section{#1}} % Paper: Kapitel = \section
 \title{Konvergenz-getriebene Entwicklung mit LLMs}
 \subtitle{Ein typisierter SPOT als Regelkreis gegen Modell-Code-Drift}
 \author{Koschnag}
 \date{\istStudieGeneriert}
 \begin{document}
 \maketitle
-\subsection{Einleitung}\input{kapitel/01-einleitung}
-\subsection{Stand der Technik}\input{kapitel/02-stand-der-technik}
-\subsection{Methode}\input{kapitel/03-methode}
-\subsection{Ökonomie}\input{kapitel/05-oekonomie}
-\subsection{Bedrohungen}\input{kapitel/06-bedrohungen}
+\input{kapitel/01-einleitung}
+\input{kapitel/02-stand-der-technik}
+\input{kapitel/03-methode}
+\input{kapitel/05-oekonomie}
+\input{kapitel/06-bedrohungen}
 \end{document}
