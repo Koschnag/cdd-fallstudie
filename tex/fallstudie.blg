@@ -1,0 +1,9 @@
+[0] Config.pm:328> INFO - This is Biber 2.21
+[0] Config.pm:331> INFO - Logfile is 'fallstudie.blg'
+[169] biber:342> INFO - === Sun Jun 14, 2026, 13:54:03
+[193] Biber.pm:421> INFO - Reading 'fallstudie.bcf'
+[303] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
+[322] bbl.pm:676> INFO - Writing 'fallstudie.bbl' with encoding 'UTF-8'
+[322] bbl.pm:779> INFO - Output to fallstudie.bbl
+[322] Biber.pm:132> WARN - The file 'fallstudie.bcf' does not contain any citations!
+[322] Biber.pm:134> INFO - WARNINGS: 1
